@@ -118,3 +118,4 @@ Working Phase: Preparing for Meeting 1
 | Jianmin Wang | Purdue University | Member | remote sensing |
 | Kai Zhu | University of Michigan | Member | global change ecology |
 | Emiley Eloe-Fadrosh | Lawrence Berkeley National Laboratory | Member | metagenomics, microbiomes |
+| Lindsay Campbell | University of Florida | Member | entomology, community ecology, environmental change |
